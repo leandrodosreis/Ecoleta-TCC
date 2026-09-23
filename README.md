@@ -1,0 +1,80 @@
+Adicionar imagem ecoleta
+
+<h1>Trabalho de Conclusão de Curso</h1>
+
+<h2>Semestre: 2026/2</h2>
+
+<h2>Orientadores:</h2>
+
+* Patrocionador [Joao-Meyer](https://github.com/Joao-Meyer)
+
+* Staff Software Engineer Frontend [fernandoleonid](https://github.com/fernandoleonid)
+  
+* Staff Software Engineer Backend [marcelnt](https://github.com/marcelnt)
+  
+* Gestor do Projeto [leandrodosreis](https://github.com/leandrodosreis)
+
+<h2>Organização</h2>
+
+├── 📂 docs  
+│ └── 📄 [WBS/EAP](https://miro.com/app/board/uXjVHpcQWO0=/?share_link_id=730846716903)  
+│ └── 📄 [protótipos](https://www.figma.com/design/b2gut0UcyvaG1Y6CXlJ366/Ecoleta?node-id=0-1&t=xCUTWxwZnZ52ffPF-1)   
+│ └── 📄 [TAP (formato WIKI)](https://github.com/leandrodosreis/Vertex-P.I/wiki/TAP)  
+│ └── 📄 [LER.docx](https://drive.google.com/drive/folders/1zyuy07k8bvG0aa6KqY76FVzksKdMMlmA?usp=drive_link)  
+├── 📂 code  
+│ └── 📂 [banco](https://github.com/KauanAlv/banco-de-dados-ecoleta)  
+│ └── 📂 [backend]()  
+│ └── 📂 [frontend estabelecimento]()  
+│ └── 📂 [frontend coletora]() 
+
+
+<h2>Escopo mínimo</h2>
+
+O projeto deverá apresentar:
+
+* Landing Page responsiva
+* Catálogo de resíduos
+* Organização por categorias
+* Página de envio de resíduos
+* Histórico de coletas
+* Integração frontend + backend
+* Versão Mobile
+* Persistência em banco de dados
+* 2 Usuarios
+  
+<h2>Tecnologias</h2>
+
+* Frontend (HTML, CSS, JS e React)  
+* Backend (Node.js)  
+* Banco (MySQL)  
+* Projetos (Github)  
+* Integração (API REST)
+* Mobile (Kotlin e Android Studio)
+  
+Obs: Outros frameworks, bibliotecas e ferramentas podem ser utilizadas, desde que aprovadas previamente pelos professores.
+
+<h2>Roteiro:</h2>
+
+* Criação da TAP (Termo de Abertura de Projeto) | certidão de nasc.  
+* Validação da TAP.  
+* Criar o Projeto (GitHub Projects)  
+* Criação de Issues (tasks)  
+* Atrelar os responsáveis (Quem responde pela Task) Assign  
+* Criar os marcos (milestones)  
+* Anexar as issues ao Project  
+* Organizar as issues no Roadmap(Diagrama de Gantt)  
+* Todos devem realizar registro as Dailys Scrum nas issues  
+
+<h2>Contribuições</h2>
+Use mensagens claras e descritivas!
+
+Commits pequenos e frequentes.
+
+Exemplo: git commit -m [funcionalidade] integração route ./login 
+
+<h2>Authors</h2>
+
+* [Leandro](https://github.com/leandrodosreis)
+* [Kauan](https://github.com/KauanAlv)
+* [Jefferson](https://github.com/JeffersonNeves0941)
+* [Gabriel](https://github.com/Grplay215)
