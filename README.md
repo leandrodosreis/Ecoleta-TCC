@@ -1,4 +1,5 @@
-Adicionar imagem ecoleta
+<img width="50%" height="50%" alt="EcoMatch" src="https://github.com/user-attachments/assets/3f1435d5-5458-45e8-96d4-e346ea46fab3" />
+
 
 <h1>Trabalho de Conclusão de Curso</h1>
 
