@@ -20,13 +20,13 @@
 ├── 📂 docs  
 │ └── 📄 [WBS/EAP](https://miro.com/app/board/uXjVHpcQWO0=/?share_link_id=730846716903)  
 │ └── 📄 [protótipos](https://www.figma.com/design/b2gut0UcyvaG1Y6CXlJ366/Ecoleta?node-id=0-1&t=xCUTWxwZnZ52ffPF-1)   
-│ └── 📄 [TAP (formato WIKI)](https://github.com/leandrodosreis/Vertex-P.I/wiki/TAP)  
+│ └── 📄 [TAP (formato WIKI)]()  
 │ └── 📄 [LER.docx](https://drive.google.com/drive/folders/1zyuy07k8bvG0aa6KqY76FVzksKdMMlmA?usp=drive_link)  
 ├── 📂 code  
 │ └── 📂 [banco](https://github.com/KauanAlv/banco-de-dados-ecoleta)  
 │ └── 📂 [backend](https://github.com/KauanAlv/back-end-ecoleta)  
-│ └── 📂 [frontend estabelecimento]()  
-│ └── 📂 [frontend coletora]() 
+│ └── 📂 [frontend estabelecimento](https://github.com/leandrodosreis/Front-Estabelecimento-Ecoleta)  
+│ └── 📂 [frontend coletora](https://github.com/leandrodosreis/Front-Coletora-Ecoleta) 
 
 
 <h2>Escopo mínimo</h2>
