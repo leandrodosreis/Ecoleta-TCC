@@ -26,7 +26,7 @@
 │ └── 📂 [banco](https://github.com/KauanAlv/banco-de-dados-ecoleta)  
 │ └── 📂 [backend](https://github.com/KauanAlv/back-end-ecoleta)  
 │ └── 📂 [frontend estabelecimento](https://github.com/leandrodosreis/Front-Estabelecimento-Ecoleta)  
-│ └── 📂 [frontend coletora](https://github.com/leandrodosreis/Front-Coletora-Ecoleta) 
+│ └── 📂 [frontend coletora](https://github.com/leandrodosreis/Front-Coletora-Ecoleta)
 
 
 <h2>Escopo mínimo</h2>
