@@ -30,6 +30,24 @@
 │ └── 📂 [frontend coletora](https://github.com/leandrodosreis/Front-Coletora-Ecoleta)
 
 
+♻ Ecoleta 
+
+Projeto de TCC do Senai para o gerenciamento de resíduos entre estabelecimentos e empresas coletoras.
+
+Sobre o projeto
+
+Muitos estabelecimentos, como restaurantes, padarias, mercados e papelarias, geram diariamente materiais que podem ser reaproveitados, como papel, papelão, plástico, vidro e metal. Do outro lado, existem empresas que fazem a coleta e o reaproveitamento desses materiais, mas nem sempre há um meio simples de conectar as duas pontas.
+
+O Ecoleta nasce para resolver isso: uma plataforma que aproxima quem gera o resíduo de quem pode coletá-lo, organizando todo o processo em um só lugar, da publicação do material até a conclusão da coleta, com histórico de cada etapa.
+
+Como funciona
+O estabelecimento cadastra o resíduo disponível (tipo de material, quantidade, data e horário).
+A empresa coletora encontra o resíduo, com a distância até o estabelecimento, e envia uma oferta de valor.
+O estabelecimento aceita ou recusa a oferta.
+Ao aceitar, é gerada uma coleta agendada.
+A empresa coletora registra os dados da execução (coletor, veículo, data e hora) e conclui a coleta.
+Cada etapa fica registrada no histórico.
+
 <h2>Escopo mínimo</h2>
 
 O projeto deverá apresentar:
