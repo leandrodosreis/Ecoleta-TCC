@@ -48,6 +48,9 @@ Ao aceitar, é gerada uma coleta agendada.
 A empresa coletora registra os dados da execução (coletor, veículo, data e hora) e conclui a coleta.
 Cada etapa fica registrada no histórico.
 
+<h2>Video Pitch</h2>
+https://youtu.be/UHq8JzMbOGs
+
 <h2>Escopo mínimo</h2>
 
 O projeto deverá apresentar:
