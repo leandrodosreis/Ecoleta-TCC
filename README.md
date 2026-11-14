@@ -1,4 +1,5 @@
-<img width="50%" height="50%" alt="EcoMatch" src="https://github.com/user-attachments/assets/3f1435d5-5458-45e8-96d4-e346ea46fab3" />
+<img width="1593" height="987" alt="Logotipo Ecoleta Sustentável" src="https://github.com/user-attachments/assets/d471f4b7-0ffc-44b6-85f2-8ca36bd8af9f" />
+
 
 
 <h1>Trabalho de Conclusão de Curso</h1>
@@ -13,7 +14,7 @@
   
 * Staff Software Engineer Backend [marcelnt](https://github.com/marcelnt)
   
-* Gestor do Projeto [leandrodosreis](https://github.com/leandrodosreis)
+* Gestor do Projeto [Leandro dos Reis](www.linkedin.com/in/leandrodosreisfilho2005)
 
 <h2>Organização</h2>
 
@@ -49,7 +50,7 @@ A empresa coletora registra os dados da execução (coletor, veículo, data e ho
 Cada etapa fica registrada no histórico.
 
 <h2>Video Pitch</h2>
-https://youtu.be/UHq8JzMbOGs
+https://youtu.be/fqI_ac7iLuw
 
 <h2>Escopo mínimo</h2>
 
@@ -97,7 +98,7 @@ Exemplo: git commit -m [funcionalidade] integração route ./login
 
 <h2>Authors</h2>
 
-* [Leandro](https://github.com/leandrodosreis)
-* [Kauan](https://github.com/KauanAlv)
+* [Leandro](www.linkedin.com/in/leandrodosreisfilho2005)
+* [Kauan](https://www.linkedin.com/in/kauan-alves1/)
 * [Jefferson](https://github.com/JeffersonNeves0941)
-* [Gabriel](https://github.com/Grplay215)
+* [Gabriel](https://www.linkedin.com/in/gabriel-renato-gr/)
