@@ -14,7 +14,7 @@
   
 * Staff Software Engineer Backend [marcelnt](https://github.com/marcelnt)
   
-* Gestor do Projeto [Leandro dos Reis](www.linkedin.com/in/leandrodosreisfilho2005)
+* Gestor do Projeto [Leandro dos Reis](https://www.linkedin.com/in/leandrodosreisfilho2005/)
 
 <h2>Organização</h2>
 
@@ -98,7 +98,7 @@ Exemplo: git commit -m [funcionalidade] integração route ./login
 
 <h2>Authors</h2>
 
-* [Leandro](www.linkedin.com/in/leandrodosreisfilho2005)
+* [Leandro](https://www.linkedin.com/in/leandrodosreisfilho2005/)
 * [Kauan](https://www.linkedin.com/in/kauan-alves1/)
 * [Jefferson](https://github.com/JeffersonNeves0941)
 * [Gabriel](https://www.linkedin.com/in/gabriel-renato-gr/)
