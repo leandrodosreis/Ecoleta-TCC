@@ -27,7 +27,7 @@
 │ └── 📂 [banco](https://github.com/KauanAlv/banco-de-dados-ecoleta)  
 │ └── 📂 [backend coletora](https://github.com/KauanAlv/back-end-coletores-ecoleta)  
 │ └── 📂 [backend estabelecimento](https://github.com/KauanAlv/back-end-estabelecimentos-ecoleta)  
-│ └── 📂 [frontend estabelecimento](https://github.com/leandrodosreis/Front-Estabelecimento-Ecoleta)  
+│ └── 📂 [mobile estabelecimento](https://github.com/leandrodosreis/TCC-Estabelecimento-Mobile)  
 │ └── 📂 [frontend coletora](https://github.com/leandrodosreis/Front-Coletora-Ecoleta)
 
 
